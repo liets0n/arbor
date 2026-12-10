@@ -25,7 +25,7 @@ def list_folder_content(path, indent=0, depth=0):
 
     p = Path(os.path.join(path, item))
 
-    if p.info.is_dir():
+    if p.is_dir():
       list_folder_content(p, indent + 1, depth + 1)
 
 
